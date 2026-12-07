@@ -1,18 +1,19 @@
 <!doctype html>
 <html lang="sv">
-  <head>
-    <link rel="stylesheet" href="style.css" />
+ <head>
     <meta charset="UTF-8" />
-    <title>Vår meny</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kafé Hörnet</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <link rel="stylesheet" href="style.css" />
   <body>
     <!-- Navigation -->
     <header>
       <div class="navigation">
         <a class="logga" href="index.html"
-          ><span aria-hidden="true">☕</span>Kafé Hörnet</a
-        >
+        ><span aria-hidden="true">☕</span>Kafé Hörnet</a>
+
+        <button class="menu-button" aria-expanded="false">☰</button>
         <nav>
           <a href="index.html">Start</a>
           <a class="aktiv" href="menu.html">Meny</a>
@@ -25,31 +26,84 @@
       <p>
         Allt bakas på plats varje morgon. Säg till om du har någon allergi så
         hjälper vi dig.
-<p>
+      </p>
         <h3>Kaffe</h3>
-      Bryggkaffe -Dagens bryggning från Järna Rosteri, påtår ingår 35 kr
-        - Espresso - Dubbel- 32 kr
-        - Cappuccino - Espresso, mjölk, mjölkskum - 45 kr
-        - Latte - Dubbel espresso och skummad mjölk - 49 kr.
-        - Chai latte - (vegansk) - Kryddigt té med havremjölk - 49 kr
+      <div class="kategori">
+    <p><strong>Bryggkaffe</strong>- Dagens bryggning från Järna Rosteri, påtår ingår.</p> 
+        <p class="pris">35 kr</p>
+        </div>
+        
+          <div class="kategori">
+        <p><strong>Espresso</strong> - Dubbel.</p>
+        <p class="pris">32kr</p>
+        </div>
+
+        <div class="kategori">   
+          <div>   
+        <p><strong> Cappuccino </strong></p>
+        <p class="beskrivning">Espresso, mjölk, mjölkskum.</p> </div>
+        <p class="pris">45 kr</p>
+        </div>
+
+        <div class="kategori">
+        <p><strong>Latte</strong> Dubbel espresso och skummad mjölk.</p>
+        <p class="pris">49 kr</p>
+        </div>
+
+        <div class="kategori">
+        <p><strong>Chai latte</strong> <span class="vegansk">Vegansk</span> - Kryddigt té med havremjölk.</p> 
+        <p class="pris">49 kr</p>
+        </div>
 
         <h3>Bakat</h3>
-        - Kanelbulle - kardemumma i degen, pärlsocker på toppen - 38 kr
-        - Kardemummabulle - vår mest sålda - 38 kr
-        - Morotskaka - frosting på cashew - 45 kr
-        - Chokladboll - klassikern, rullad i kokos - 25 kr
-        - Surdegsmacka - Rostad, med västerbottenost och picklad rödlök - 75 kr
+        <div class="kategori">
+        <p><strong>Kanelbulle</strong> - kardemumma i degen, pärlsocker på toppen.</p>
+        <p class="pris">38 kr</p>
+        </div>
+        
+        <div class="kategori">
+        <p><strong>Kardemummabulle</strong> - vår mest sålda.</p>
+        <p class="pris">38 kr</p>
+</div>
+
+<div class="kategori">
+        <p><strong>Morotskaka</strong> <span class="vegansk">Vegansk</span> - frosting på cashew.</p> 
+        <p class="pris"> 45 kr</p>
+        </div>
+
+        <div class="kategori">
+        <p><strong>Chokladboll</strong> - klassikern, rullad i kokos.</p>
+        <p class="pris">25 kr</p>
+        </div>
+
+        <div class="kategori">
+        <p><strong>Surdegsmacka</strong> - Rostad, med västerbottenost och picklad rödlök.</p>
+        <p class="pris">75 kr</p>
+        </div>
 
         <h3>Lunch</h3>
         <p>
           Serveras mellan 11-14.
         </p>
-        - Dagens soppa (vegansk) - byts varje dag, alltid med bröd. - 115 kr
-        - Sallad med halloumi - rostade rotfrukter, linser, citronvinägrett - 129 kr
-        - Toast hörnet - skinka, ost, senapskräm. Serveras med en liten sallad. - 109 kr
-        - Dagens paj - Fråga i disken - 119 kr
-      
-      </p>
+        <div class="kategori">
+        <p><strong>Dagens soppa</strong> <span class="vegansk">Vegansk</span> - byts varje dag, alltid med bröd.</p>
+        <p class="pris">115 kr</p>
+        </div>
+
+        <div class="kategori">
+        <p><strong>Sallad med halloumi</strong> - rostade rotfrukter, linser, citronvinägrett.</p>
+        <p class="pris"> 129 kr</p>
+        </div>
+
+        <div class="kategori">
+        <p><strong>Toast hörnet</strong> - skinka, ost, senapskräm. Serveras med en liten sallad.</p>
+        <p class="pris"> 109 kr</p>
+        </div>
+
+        <div class="kategori">
+        <p><strong>Dagens paj</strong> - Fråga i disken.</p> 
+        <p class="pris"> 119 kr</p>
+      </div>      </p>
     </main>
   
     </p>
@@ -60,9 +114,7 @@
         <h3>Hitta hit</h3>
         <p>Hörngatan 12, 118 65 Stockholm.</p>
         <p>Två minuter från Mariatorgets tunnelbana.</p>
-        <p>© Kafé Hörnet 2026</p>
       </div>
-      <div>
         <h3>Öppettider</h3>
         <p>Måndag–fredag 07.30–18.00</p>
         <p>Lördag–söndag 09.00–17.00</p>
@@ -74,4 +126,6 @@
       </div>
     </div>
   </footer>
+    <script src="script.js"></script>
+  </body>
 </html>

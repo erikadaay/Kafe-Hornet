@@ -11,10 +11,7 @@ body {
   line-height: 1.6;
   position: relative;
 }
-footer {
-  position: absolute;
-  bottom: 0px;
-}
+
 h1,
 h2,
 h3 {
@@ -25,7 +22,7 @@ h1 {
   font-size: 42px;
 }
 h2 {
-  font-size: 30px;
+  font-size: 36px;
 }
 h3 {
   font-size: 22px;
@@ -154,11 +151,6 @@ main {
 .fel {
   color: #c0392b;
 }
-/* SIDFOT */
-footer {
-  background: #f1e8dc;
-  width: 100%;
-}
 
 .kort-rad img {
   aspect-ratio: 3 / 2;
@@ -166,48 +158,84 @@ footer {
   border-radius: 12px;
   height: 200px;
 }
-.sidfot {
-  max-width: 1100px;
-  margin: auto;
-  padding: 12px 24px;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+
+.hidden {
+  display: none;
 }
 
-.sidfot h3 {
-  font-size: 16px;
-  margin: 0 0 6px;
+.open {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
 }
 
-.sidfot p,
-.sidfot a {
-  font-size: 13px;
-  margin: 2px 0;
-  line-height: 1.4;
-}
 /* MOBILANPASSNING */
+
+.navigation {
+  position: relative;
+}
+
+.meny-button {
+  display: none;
+  background: none;
+  border: none;
+  color: #2b2118;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+@media (min-width: 700px) {
+  .menu-button {
+    display: none;
+  }
+}
+
 @media (max-width: 699px) {
   .navigation {
-    flex-direction: column;
+    flex-direction: row;
     gap: 15px;
   }
-  nav a {
-    margin: 0 8px;
+
+  .meny-button {
+    display: block;
   }
+
+  .navigation nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fbf7f2;
+    padding: 20px;
+    flex-direction: column;
+    gap: 15px;
+    border-bottom: 1px solid #e6dccf;
+    z-index: 10;
+  }
+
+  .navigation nav.open {
+    display: flex;
+  }
+  .navigation nav a {
+    margin: 0;
+  }
+
   .valkomst {
     grid-template-columns: 1fr;
     gap: 24px;
   }
+
   .kort-rad {
     grid-template-columns: 1fr;
   }
-  .sidfot {
-    grid-template-columns: 1fr;
-  }
+
   h1 {
     font-size: 32px;
   }
+
   .bildruta {
     height: 280px;
   }
@@ -225,10 +253,73 @@ footer {
   max-width: 600px;
   margin: 40px auto;
   padding: 0 20px;
+  display: flex;
 }
 
 /*INFO RUTA - BRA ATT VETA*/
 .inforuta {
   background-color: #f1e8dc;
   border: 2px;
+  border-radius: 12px;
+  padding: 1rem;
+  flex: 1;
+}
+
+.inforuta h3 {
+  font-size: 1.6rem;
+}
+
+.inforuta li {
+  font-size: 1rem;
+}
+
+/*PRIS*/
+.pris {
+  color: #b5502b;
+  margin-left: auto;
+}
+
+/*VEGANSK*/
+.vegansk {
+  color: #ffffff;
+  background-color: #5e7f5a;
+  padding: 3px;
+  border-radius: 12px;
+  font-size: small;
+}
+
+/*MENY KATEGORIER*/
+.kategori {
+  border-bottom: solid 1px #c2c2c2fd;
+  justify-content: space-between;
+  display: flex;
+  padding-bottom: 20px;
+}
+
+/*SIDFOT*/
+.sidfot {
+  background-color: #f1e8dc;
+  display: flex;
+  justify-content: space-around;
+}
+
+/*/ MENYBESKRIVNING /*/
+.beskrivning {
+  color: #2b2118;
+}
+
+.main-booking {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.boka-bord {
+  flex: 3;
+  color: #2b2118;
+}
+
+.boka-bord input {
+  width: 100%;
 }
