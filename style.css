@@ -378,3 +378,9 @@ main {
 #bekraftelse:empty {
   display: none;
 }
+
+/*MENYSEKTION*/
+.menysection {
+  padding: 20px;
+  margin-bottom: 30px;
+}
