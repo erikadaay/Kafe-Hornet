@@ -15,7 +15,6 @@ const form = document.querySelector("#bokningsform");
 if (form) {
   form.addEventListener("submit", function (event) {
     event.preventDefault();
-    let allOk = true;
 
     const namn = document.querySelector("#namn");
     const epost = document.querySelector("#epost");
