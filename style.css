@@ -51,6 +51,9 @@ header {
   color: #2b2118;
   text-decoration: none;
 }
+.logga a {
+  text-decoration: none;
+}
 nav a {
   color: #2b2118;
   text-decoration: none;
@@ -150,6 +153,9 @@ main {
 /* FELMEDDELANDEN */
 .fel {
   color: #c0392b;
+  font-size: 14px;
+  display: block;
+  margin-top: 5px;
 }
 
 .kort-rad img {
@@ -163,21 +169,13 @@ main {
   display: none;
 }
 
-.open {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-}
-
 /* MOBILANPASSNING */
 
 .navigation {
   position: relative;
 }
 
-.meny-button {
+.menu-button {
   display: none;
   background: none;
   border: none;
@@ -189,6 +187,13 @@ main {
 @media (min-width: 700px) {
   .menu-button {
     display: none;
+    .open {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
   }
 }
 
@@ -198,7 +203,7 @@ main {
     gap: 15px;
   }
 
-  .meny-button {
+  .menu-button {
     display: block;
   }
 
@@ -241,8 +246,6 @@ main {
   }
 }
 
-/*/MOBILANPASSNING SIDFOT*/
-
 /*MENY*/
 .meny-container {
   max-width: 900px;
@@ -279,6 +282,7 @@ main {
 .pris {
   color: #b5502b;
   margin-left: auto;
+  text-wrap: nowrap;
 }
 
 /*VEGANSK*/
@@ -322,6 +326,55 @@ main {
   color: #2b2118;
 }
 
+.boka-bord textarea,
+.boka-bord select,
 .boka-bord input {
-  width: 100%;
+  width: 80%;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid #e6dccf;
+}
+
+.bokningsknapp {
+  color: #ffffff;
+  background-color: #b5502b;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  font-size: medium;
+  border: none;
+}
+
+/* MOBILANPASSNING FOOTER */
+@media (max-width: 700px) {
+  footer .sidfot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 15px;
+    gap: 25px;
+  }
+}
+
+/*MOBILANPASSNING BRA ATT VETA RUTAN*/
+@media (max-width: 700px) {
+  .main-booking {
+    flex-direction: column;
+  }
+}
+
+#bekraftelse {
+  background-color: #e8efe5;
+  color: #5e7f5a;
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+#bekraftelse:empty {
+  display: none;
 }

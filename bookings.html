@@ -25,52 +25,70 @@
 
     <main class="main-booking">
       <section class="boka-bord">
-        <h2>Boka bord</h2>
+        <h1>Boka bord</h1>
 
         <p>
           Vänligen fyll i formuläret nedan för att boka bord. Vi återkommer med
           en bekräftelse via e-post.
         </p>
 
-        <form>
+        <form id="bokningsform" novalidate>
           <p>
             <label for="namn">Namn</label><br />
             <input id="namn" type="text" required />
+            <span id="namn-fel" class="fel"></span>
           </p>
           <p>
             <label for="epost">E-post</label><br />
             <input id="epost" type="email" required />
+            <span id="epost-fel" class="fel"></span>
           </p>
           <label for="datum">Datum</label><br />
           <input id="datum" type="date" required />
+          <span id="datum-fel" class="fel"></span>
+
           <p>
             <label for="tid">Tid</label><br />
-            <select name="tid" id="tid">
+            <select name="tid" id="tid" required>
               <option value="9">09:00</option>
+              <option value="9:30">09:30</option>
               <option value="10">10:00</option>
+              <option value="10:30">10:30</option>
               <option value="11">11:00</option>
+              <option value="11:30">11:30</option>
               <option value="12">12:00</option>
+              <option value="12:30">12:30</option>
               <option value="13">13:00</option>
+              <option value="13:30">13:30</option>
               <option value="14">14:00</option>
+              <option value="14:30">14:30</option>
               <option value="15">15:00</option>
+              <option value="15:30">15:30</option>
               <option value="16">16:00</option>
             </select>
+            <span id="tid-fel" class="fel"></span>
           </p>
           <p>
             <label for="antal-personer">Antal personer</label><br />
             <input id="antal-personer" type="number" min="1" required />
+            <span id="antal-fel" class="fel"></span>
           </p>
           <p>
             <label for="meddelande">Meddelande (frivilligt)</label><br />
             <textarea name="meddelande" id="meddelande"></textarea>
           </p>
           <p>
-            <button>Skicka bokning</button>
+            <button class="bokningsknapp">Skicka bokning</button>
           </p>
+
+          <p id="bekraftelse"></p>
         </form>
+        <div class="cofirmation-div hidden">
+          <p id="confirmation"></p>
+        </div>
       </section>
       <section class="inforuta">
-        <h3>Bra att veta</h3>
+        <h2>Bra att veta</h2>
         <ul>
           <li>Vi håller bordet 15 minuter efter bokad tid.</li>
           <li>Vi har barnstolar och plats för barnvagn.</li>
